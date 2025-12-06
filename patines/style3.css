@@ -1,0 +1,197 @@
+:root {
+    --primary-color: #ff6b77;
+    --secondary-color: #1d3557;
+    --text-color: #333;
+    --light-color: #f1f1f1;
+    --dark-color: #222;
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    line-height: 1.6;
+    background-color: #ffffff;
+    color: var(--text-color);
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    margin-bottom: 0.5em;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    background: #ff4545;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+header img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+header nav a {
+    color: var(--dark-color);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color var(--transition-speed);
+    font-size: 1.2em;
+
+}
+
+header nav a:hover {
+    color: var(--primary-color);
+    color: #fff;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 6rem 1rem;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img-patines.pnj.jpg') center/cover no-repeat;
+    color: #fff;
+}
+
+#hero h1 {
+    font-size: 3.2rem;
+    max-width: 600px;
+    font-size: 4em;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+button:hover {
+    background-color: #a4161a;
+}
+
+#Casi-pro {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+#Casi-pro h2 {
+    font-size: 2rem;
+    margin-top: 1rem;
+    color: var(--secondary-color);
+}
+
+.color-palabra {
+    color: var(--primary-color);
+}
+
+#nuestros-programas {
+    background-color: var(--secondary-color);
+    color: #fff;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.programas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.carta {
+    background: #fff;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform var(--transition-speed);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.carta:hover {
+    transform: translateY(-5px);
+}
+
+#caracteristicas {
+    background: var(--light-color);
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: #ffc4c4;
+}
+
+#caracteristicas li {
+    font-size: 1.25rem;
+    margin: 1rem 0;
+    font-weight: 600;
+}
+
+#final {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('patines3.png') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 6rem 1rem;
+}
+
+#final h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: #f9f9f9;
+    text-align: center;
+    padding: 1.5rem 0;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    header nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header nav a {
+        margin: 10px 0;
+    }
+
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #final h2 {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Patines</title>
+  <link rel="stylesheet" href="style3.css">
+  <link rel="stylesheet" href="explora.js">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="logo.jpg.jpg" alt="Logo">
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="carrito.html">Programas</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero">
+    <h1>Patina con estilo</h1>
+    <a href="carrito.html">
+      <button id="explorabtn">Explorar</button> 
+    </a>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>Preparate <span class="color-palabra">Fisicamente!</span></h2>
+      <p>Descubre la experiencia de patinar con nuestros equipos de calidad. Diseñados para todos los niveles y estilos.</p>
+    </div>
+  </section>
+
+  <section id="programas">
+    <div class="container">
+      <h2>Nuestros Patines</h2>
+      <div class="programas">
+        <div class="carta" style="background-image: url('patines1.png.png');">
+          <h3>Patines Urbanos</h3>
+          <p>Diseñados para la ciudad. Cómodos, rápidos y con estilo.</p>
+          <button>+ Info</button>
+        </div>
+        <div class="carta" style="background-image: url('patines2.png.jpg');">
+          <h3>Patines Profesionales</h3>
+          <p>Máximo rendimiento y precisión para patinadores expertos.</p>
+          <button>+ Info</button>
+        </div>
+        <div class="carta" style="background-image: url('patines3.png');">
+          <h3>Patines para Niños</h3>
+          <p>Seguros, ajustables y coloridos para los más pequeños.</p>
+          <button>+ Info</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="caracteristicas">
+    <div class="container">
+      <ul>
+        <li>100% Online</li>
+        <li>Flexibilidad de horario</li>
+        <li>Soporte técnico</li>
+        <li>Contáctanos</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="final">
+    <h2>¿Listo para patinar?</h2>
+    <a href="index.html">
+        <button id="aplicaBtn">Aplica ya</button>
+    </a>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Tienda de Patines. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="explora.js"></script>
+
+
+  <script>
+      const aplicaBtn = document.getElementById('aplicaBtn');
+      const explorabtn = document.getElementById('explorabtn');
+
+      explorabtn.addEventListener("click", function() {
+        window.location.href = "carrito.html";
+      });
+
+      aplicaBtn.addEventListener("click", function() {
+    // Redirige a una nueva página (cambia la URL de destino a lo que necesites)
+    window.location.href = "index.html";  
+    });
+  </script>
+ 
+</body>
+</html>
